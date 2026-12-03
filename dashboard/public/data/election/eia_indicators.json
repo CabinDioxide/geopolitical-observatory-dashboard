@@ -1,33 +1,33 @@
 {
-  "fetched_at": "2026-12-02T00:43:23.678328Z",
+  "fetched_at": "2026-12-03T05:54:41.895236Z",
   "source": "https://ir.eia.gov/wpsr/table1.csv",
   "metrics": {
     "commercial_crude_mbbl": {
       "label": "Commercial (Excluding SPR)",
-      "current": 418.906,
-      "previous_week": 417.797,
-      "year_ago": 426.929,
-      "current_date": "11/20/26",
-      "prev_week_date": "11/13/26",
-      "year_ago_date": "11/21/25"
+      "current": 422.194,
+      "previous_week": 418.906,
+      "year_ago": 427.503,
+      "current_date": "11/27/26",
+      "prev_week_date": "11/20/26",
+      "year_ago_date": "11/28/25"
     },
     "spr_mbbl": {
       "label": "Strategic Petroleum Reserve (SPR)",
-      "current": 273.465,
-      "previous_week": 276.361,
-      "year_ago": 411.424,
-      "current_date": "11/20/26",
-      "prev_week_date": "11/13/26",
-      "year_ago_date": "11/21/25"
+      "current": 270.458,
+      "previous_week": 273.465,
+      "year_ago": 411.674,
+      "current_date": "11/27/26",
+      "prev_week_date": "11/20/26",
+      "year_ago_date": "11/28/25"
     },
     "total_stocks_mbbl": {
       "label": "Total Stocks (Including SPR)",
-      "current": 1496.032,
-      "previous_week": 1501.299,
-      "year_ago": 1682.173,
-      "current_date": "11/20/26",
-      "prev_week_date": "11/13/26",
-      "year_ago_date": "11/21/25"
+      "current": 1495.197,
+      "previous_week": 1496.032,
+      "year_ago": 1687.647,
+      "current_date": "11/27/26",
+      "prev_week_date": "11/20/26",
+      "year_ago_date": "11/28/25"
     }
   },
   "_meta": {
