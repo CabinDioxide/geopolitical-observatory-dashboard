@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-05T14:55:46.903721Z",
-  "duration_seconds": 265.1,
+  "last_run": "2026-12-06T14:54:41.125344Z",
+  "duration_seconds": 264.1,
   "sources": {
     "gdelt": {
       "status": "ok",
-      "features": 860
+      "features": 691
     },
     "acled": {
       "status": "skipped",
@@ -26,7 +26,7 @@
     },
     "ais": {
       "status": "ok",
-      "features": 206,
+      "features": 238,
       "sanctioned_in_chokepoints": 0
     },
     "fred": {
