@@ -2,21 +2,21 @@
   "_meta": {
     "source": "OFAC SDN",
     "url": "https://www.treasury.gov/ofac/downloads/sdn.xml",
-    "fetched_at": "2026-12-06T14:50:35.458799Z",
-    "total_vessels": 1569,
-    "with_mmsi": 839,
-    "with_imo": 1558,
+    "fetched_at": "2026-12-07T17:48:11.100795Z",
+    "total_vessels": 1561,
+    "with_mmsi": 832,
+    "with_imo": 1550,
     "programs": {
       "CUBA": 2,
-      "IRAN": 188,
-      "SDGT": 114,
+      "IRAN": 187,
+      "SDGT": 113,
       "DPRK": 29,
       "DPRK3": 11,
       "UKRAINE-EO13685": 7,
       "DPRK4": 65,
       "LIBYA3": 7,
-      "NPWMD": 122,
-      "IFSR": 128,
+      "NPWMD": 121,
+      "IFSR": 127,
       "IRAN-CON-ARMS-EO": 1,
       "VENEZUELA-EO13850": 54,
       "CUBA-EO14404": 5,
@@ -31,7 +31,7 @@
       "RUSSIA-EO14024": 444,
       "GLOMAG": 157,
       "IRAN-EO13846": 131,
-      "IRAN-EO13902": 351,
+      "IRAN-EO13902": 345,
       "UKRAINE-EO13662": 182,
       "ILLICIT-DRUGS-EO14059": 10
     }
@@ -2122,19 +2122,6 @@
       "mmsi": "511101405",
       "call_sign": "T8A4761",
       "vessel_type": "LPG Tanker",
-      "flag": "Palau"
-    },
-    "511101150": {
-      "uid": "50101",
-      "name": "DIVINE POWER",
-      "remarks": "(Linked To: DP SHIPPING LIMITED)",
-      "programs": [
-        "SDGT"
-      ],
-      "imo": "9171357",
-      "mmsi": "511101150",
-      "call_sign": "T8A4414",
-      "vessel_type": "Chemical/Products Tanker",
       "flag": "Palau"
     },
     "511101151": {
@@ -6285,19 +6272,6 @@
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Palau"
     },
-    "354068000": {
-      "uid": "53889",
-      "name": "GLOBAL STAR",
-      "remarks": "(Linked To: BRAR, Jugwinder Singh)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9164500",
-      "mmsi": "354068000",
-      "call_sign": "3FYM8",
-      "vessel_type": "Chemical/Oil Tanker",
-      "flag": "Panama"
-    },
     "374808000": {
       "uid": "53890",
       "name": "GLOBAL ACE",
@@ -7104,19 +7078,6 @@
       "call_sign": "3E3740",
       "vessel_type": "Crude Oil Tanker",
       "flag": "Panama"
-    },
-    "636014160": {
-      "uid": "54799",
-      "name": "URANUS",
-      "remarks": "(Linked To: SHAMKHANI, Mohammad Hossein)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9248485",
-      "mmsi": "636014160",
-      "call_sign": "D5YQ2",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Tanzania"
     },
     "352002249": {
       "uid": "54801",
@@ -8600,19 +8561,6 @@
       "vessel_type": "Crude Oil Tanker",
       "flag": "Unknown"
     },
-    "511101920": {
-      "uid": "56549",
-      "name": "KURDOS",
-      "remarks": "(Linked To: KURDOS SHIPPING INC.)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9236731",
-      "mmsi": "511101920",
-      "call_sign": "T8A5448",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Palau"
-    },
     "352001708": {
       "uid": "56550",
       "name": "KASSIA",
@@ -8925,19 +8873,6 @@
       "vessel_type": "Chemical/Products Tanker",
       "flag": "Barbados"
     },
-    "339000161": {
-      "uid": "56644",
-      "name": "DIANA",
-      "remarks": "(Linked To: ALEAH SHIPPING INC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9255945",
-      "mmsi": "339000161",
-      "call_sign": "6YWV8",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Jamaica"
-    },
     "518998202": {
       "uid": "56645",
       "name": "J M A",
@@ -9054,19 +8989,6 @@
       "call_sign": "D6A4259",
       "vessel_type": "LPG Tanker",
       "flag": "Comoros"
-    },
-    "511100397": {
-      "uid": "56839",
-      "name": "AL DIAB II",
-      "remarks": "(Linked To: BLACK STONE OIL AND GAS)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9053816",
-      "mmsi": "511100397",
-      "call_sign": "T8A3535",
-      "vessel_type": "LPG Tanker",
-      "flag": "Palau"
     },
     "511101558": {
       "uid": "56852",
@@ -9548,19 +9470,6 @@
       "call_sign": "8PPB",
       "vessel_type": "Crude Oil Tanker",
       "flag": "Barbados"
-    },
-    "620999032": {
-      "uid": "57016",
-      "name": "FELICITA",
-      "remarks": "(Linked To: VAST MARINE INC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9167162",
-      "mmsi": "620999032",
-      "call_sign": "D6A3040",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Comoros"
     },
     "352001849": {
       "uid": "57032",
@@ -14563,21 +14472,6 @@
       "call_sign": null,
       "vessel_type": "Bulk Carrier",
       "flag": "Iran"
-    },
-    "9032666": {
-      "uid": "25355",
-      "name": "KHURAN",
-      "remarks": "(Linked To: ISLAMIC REPUBLIC OF IRAN SHIPPING LINES)",
-      "programs": [
-        "IRAN",
-        "NPWMD",
-        "IFSR"
-      ],
-      "imo": "9032666",
-      "mmsi": null,
-      "call_sign": null,
-      "vessel_type": "Products Tanker",
-      "flag": "Togo"
     },
     "9274941": {
       "uid": "25356",
@@ -22306,19 +22200,6 @@
       "vessel_type": "LPG Tanker",
       "flag": "Palau"
     },
-    "9171357": {
-      "uid": "50101",
-      "name": "DIVINE POWER",
-      "remarks": "(Linked To: DP SHIPPING LIMITED)",
-      "programs": [
-        "SDGT"
-      ],
-      "imo": "9171357",
-      "mmsi": "511101150",
-      "call_sign": "T8A4414",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Palau"
-    },
     "9160475": {
       "uid": "50103",
       "name": "LPG OM",
@@ -26853,19 +26734,6 @@
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Palau"
     },
-    "9164500": {
-      "uid": "53889",
-      "name": "GLOBAL STAR",
-      "remarks": "(Linked To: BRAR, Jugwinder Singh)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9164500",
-      "mmsi": "354068000",
-      "call_sign": "3FYM8",
-      "vessel_type": "Chemical/Oil Tanker",
-      "flag": "Panama"
-    },
     "9190078": {
       "uid": "53890",
       "name": "GLOBAL ACE",
@@ -27672,19 +27540,6 @@
       "call_sign": "3E3740",
       "vessel_type": "Crude Oil Tanker",
       "flag": "Panama"
-    },
-    "9248485": {
-      "uid": "54799",
-      "name": "URANUS",
-      "remarks": "(Linked To: SHAMKHANI, Mohammad Hossein)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9248485",
-      "mmsi": "636014160",
-      "call_sign": "D5YQ2",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Tanzania"
     },
     "9282481": {
       "uid": "54801",
@@ -29194,19 +29049,6 @@
       "vessel_type": "Crude Oil Tanker",
       "flag": "Unknown"
     },
-    "9236731": {
-      "uid": "56549",
-      "name": "KURDOS",
-      "remarks": "(Linked To: KURDOS SHIPPING INC.)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9236731",
-      "mmsi": "511101920",
-      "call_sign": "T8A5448",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Palau"
-    },
     "9409986": {
       "uid": "56550",
       "name": "KASSIA",
@@ -29558,19 +29400,6 @@
       "vessel_type": "Chemical/Products Tanker",
       "flag": "Barbados"
     },
-    "9255945": {
-      "uid": "56644",
-      "name": "DIANA",
-      "remarks": "(Linked To: ALEAH SHIPPING INC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9255945",
-      "mmsi": "339000161",
-      "call_sign": "6YWV8",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Jamaica"
-    },
     "9246487": {
       "uid": "56645",
       "name": "J M A",
@@ -29700,19 +29529,6 @@
       "call_sign": "D6A4259",
       "vessel_type": "LPG Tanker",
       "flag": "Comoros"
-    },
-    "9053816": {
-      "uid": "56839",
-      "name": "AL DIAB II",
-      "remarks": "(Linked To: BLACK STONE OIL AND GAS)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9053816",
-      "mmsi": "511100397",
-      "call_sign": "T8A3535",
-      "vessel_type": "LPG Tanker",
-      "flag": "Palau"
     },
     "9046784": {
       "uid": "56852",
@@ -30233,19 +30049,6 @@
       "call_sign": "8PPB",
       "vessel_type": "Crude Oil Tanker",
       "flag": "Barbados"
-    },
-    "9167162": {
-      "uid": "57016",
-      "name": "FELICITA",
-      "remarks": "(Linked To: VAST MARINE INC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9167162",
-      "mmsi": "620999032",
-      "call_sign": "D6A3040",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Comoros"
     },
     "9332614": {
       "uid": "57032",
