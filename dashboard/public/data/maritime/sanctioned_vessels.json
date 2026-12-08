@@ -2,10 +2,10 @@
   "_meta": {
     "source": "OFAC SDN",
     "url": "https://www.treasury.gov/ofac/downloads/sdn.xml",
-    "fetched_at": "2026-12-07T17:48:11.100795Z",
-    "total_vessels": 1561,
-    "with_mmsi": 832,
-    "with_imo": 1550,
+    "fetched_at": "2026-12-08T17:23:57.127617Z",
+    "total_vessels": 1563,
+    "with_mmsi": 834,
+    "with_imo": 1552,
     "programs": {
       "CUBA": 2,
       "IRAN": 187,
@@ -31,7 +31,7 @@
       "RUSSIA-EO14024": 444,
       "GLOMAG": 157,
       "IRAN-EO13846": 131,
-      "IRAN-EO13902": 345,
+      "IRAN-EO13902": 347,
       "UKRAINE-EO13662": 182,
       "ILLICIT-DRUGS-EO14059": 10
     }
@@ -11043,6 +11043,32 @@
       "call_sign": "CLBS",
       "vessel_type": "LPG Tanker",
       "flag": "Cuba"
+    },
+    "350888000": {
+      "uid": "59312",
+      "name": "HAO FAN",
+      "remarks": "(Linked To: SAPPHIRE MARITIME LTD)",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "imo": "9258167",
+      "mmsi": "350888000",
+      "call_sign": "H7CZ3",
+      "vessel_type": "Crude Oil Tanker",
+      "flag": "Nicaragua"
+    },
+    "477017500": {
+      "uid": "59316",
+      "name": "SALUTE LEGEND",
+      "remarks": "(Linked To: POWERFUL SUPER LIMITED)",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "imo": "9174622",
+      "mmsi": "477017500",
+      "call_sign": "VRLN9",
+      "vessel_type": "Chemical/Oil Tanker",
+      "flag": "Hong Kong"
     }
   },
   "by_imo": {
@@ -31661,6 +31687,32 @@
       "call_sign": "CLBS",
       "vessel_type": "LPG Tanker",
       "flag": "Cuba"
+    },
+    "9258167": {
+      "uid": "59312",
+      "name": "HAO FAN",
+      "remarks": "(Linked To: SAPPHIRE MARITIME LTD)",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "imo": "9258167",
+      "mmsi": "350888000",
+      "call_sign": "H7CZ3",
+      "vessel_type": "Crude Oil Tanker",
+      "flag": "Nicaragua"
+    },
+    "9174622": {
+      "uid": "59316",
+      "name": "SALUTE LEGEND",
+      "remarks": "(Linked To: POWERFUL SUPER LIMITED)",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "imo": "9174622",
+      "mmsi": "477017500",
+      "call_sign": "VRLN9",
+      "vessel_type": "Chemical/Oil Tanker",
+      "flag": "Hong Kong"
     }
   }
 }
