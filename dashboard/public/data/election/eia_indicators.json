@@ -1,37 +1,6 @@
 {
-  "fetched_at": "2026-12-08T17:28:03.734978Z",
-  "source": "https://ir.eia.gov/wpsr/table1.csv",
-  "metrics": {
-    "commercial_crude_mbbl": {
-      "label": "Commercial (Excluding SPR)",
-      "current": 422.194,
-      "previous_week": 418.906,
-      "year_ago": 427.503,
-      "current_date": "11/27/26",
-      "prev_week_date": "11/20/26",
-      "year_ago_date": "11/28/25"
-    },
-    "spr_mbbl": {
-      "label": "Strategic Petroleum Reserve (SPR)",
-      "current": 270.458,
-      "previous_week": 273.465,
-      "year_ago": 411.674,
-      "current_date": "11/27/26",
-      "prev_week_date": "11/20/26",
-      "year_ago_date": "11/28/25"
-    },
-    "total_stocks_mbbl": {
-      "label": "Total Stocks (Including SPR)",
-      "current": 1495.197,
-      "previous_week": 1496.032,
-      "year_ago": 1687.647,
-      "current_date": "11/27/26",
-      "prev_week_date": "11/20/26",
-      "year_ago_date": "11/28/25"
-    }
-  },
   "_meta": {
-    "status": "ok",
-    "rows": 3
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://ir.eia.gov/wpsr/table1.csv"
   }
 }
