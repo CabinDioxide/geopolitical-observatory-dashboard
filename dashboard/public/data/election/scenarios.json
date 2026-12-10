@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-09T19:40:14.650788Z",
+  "computed_at": "2026-12-10T21:38:15.464190Z",
   "scenarios": [
     {
       "scenario": "A_easing",
@@ -23,8 +23,8 @@
           "G_real_growth_pct": 1.74,
           "P_admin_inflation_pct": 3.07,
           "Z_good_news_quarters": 5,
-          "cpi_yoy_2026_2028": 4.23,
-          "cpi_yoy_no_tariff_counterfactual": 3.13,
+          "cpi_yoy_2026_2028": 3.88,
+          "cpi_yoy_no_tariff_counterfactual": 2.78,
           "unrate_pct": 4.13,
           "michigan_ics": 47.5,
           "approval_net": -20.3,
@@ -84,25 +84,25 @@
       },
       "lewis_beck_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 45.89,
-        "lower_95ci": 40.89,
-        "upper_95ci": 50.89,
+        "incumbent_two_party_pct": 46.19,
+        "lower_95ci": 41.19,
+        "upper_95ci": 51.19,
         "rmse": 2.5,
-        "win_prob": 0.05,
+        "win_prob": 0.064,
         "inputs": {
           "unrate_pct": 4.13,
-          "cpi_yoy_pct": 4.23,
-          "misery_index": 8.36
+          "cpi_yoy_pct": 3.88,
+          "misery_index": 8.01
         },
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 47.74,
-        "lower_95ci": 45.6,
-        "upper_95ci": 49.89,
+        "incumbent_two_party_pct": 47.81,
+        "lower_95ci": 45.66,
+        "upper_95ci": 49.95,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
-        "win_prob": 0.018,
+        "win_prob": 0.02,
         "weights": {
           "fair": 0.214,
           "hibbs": 0.29,
@@ -113,7 +113,7 @@
           "fair_pct": 56.44,
           "hibbs_pct": 51.62,
           "abramowitz_pct": 38.56,
-          "lewis_beck_pct": 45.89
+          "lewis_beck_pct": 46.19
         }
       },
       "tariff_sensitivity_2028": [
@@ -122,16 +122,16 @@
           "tariff_rate_pct": 5.0,
           "label": "\u8d38\u6613\u548c\u89e3\uff0c\u5173\u7a0e\u56de\u5230 5%",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 3.38,
+          "projected_cpi_yoy": 3.03,
           "projected_approval_2028": -20.3,
-          "ensemble_R_two_party_pct": 48.02,
+          "ensemble_R_two_party_pct": 48.09,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 57.02,
             "hibbs_invariant": 51.62,
             "abramowitz": 38.56,
-            "lewis_beck": 46.62
+            "lewis_beck": 46.91
           }
         },
         {
@@ -139,16 +139,16 @@
           "tariff_rate_pct": 13.5,
           "label": "\u7ef4\u6301\u5f53\u524d 13.5%\uff08\u57fa\u7ebf\uff09",
           "is_baseline_tariff": true,
-          "projected_cpi_yoy": 4.23,
+          "projected_cpi_yoy": 3.88,
           "projected_approval_2028": -20.3,
-          "ensemble_R_two_party_pct": 47.74,
+          "ensemble_R_two_party_pct": 47.81,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 56.44,
             "hibbs_invariant": 51.62,
             "abramowitz": 38.56,
-            "lewis_beck": 45.89
+            "lewis_beck": 46.19
           }
         },
         {
@@ -156,16 +156,16 @@
           "tariff_rate_pct": 22.0,
           "label": "\u518d\u6b21\u5347\u7ea7\u5230 22%\uff084 \u6708\u5cf0\u503c\u6c34\u5e73\uff09",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 5.08,
+          "projected_cpi_yoy": 4.73,
           "projected_approval_2028": -20.3,
-          "ensemble_R_two_party_pct": 47.46,
+          "ensemble_R_two_party_pct": 47.53,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 55.85,
             "hibbs_invariant": 51.62,
             "abramowitz": 38.56,
-            "lewis_beck": 45.17
+            "lewis_beck": 45.47
           }
         }
       ],
@@ -216,8 +216,8 @@
           "G_real_growth_pct": 1.07,
           "P_admin_inflation_pct": 3.27,
           "Z_good_news_quarters": 4,
-          "cpi_yoy_2026_2028": 4.61,
-          "cpi_yoy_no_tariff_counterfactual": 3.51,
+          "cpi_yoy_2026_2028": 4.26,
+          "cpi_yoy_no_tariff_counterfactual": 3.16,
           "unrate_pct": 4.47,
           "michigan_ics": 46.3,
           "approval_net": -20.2,
@@ -277,22 +277,22 @@
       },
       "lewis_beck_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 45.28,
-        "lower_95ci": 40.28,
-        "upper_95ci": 50.28,
+        "incumbent_two_party_pct": 45.58,
+        "lower_95ci": 40.58,
+        "upper_95ci": 50.58,
         "rmse": 2.5,
-        "win_prob": 0.03,
+        "win_prob": 0.039,
         "inputs": {
           "unrate_pct": 4.47,
-          "cpi_yoy_pct": 4.61,
-          "misery_index": 9.08
+          "cpi_yoy_pct": 4.26,
+          "misery_index": 8.73
         },
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 46.73,
-        "lower_95ci": 44.59,
-        "upper_95ci": 48.87,
+        "incumbent_two_party_pct": 46.8,
+        "lower_95ci": 44.65,
+        "upper_95ci": 48.94,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.001,
@@ -306,7 +306,7 @@
           "fair_pct": 54.87,
           "hibbs_pct": 49.75,
           "abramowitz_pct": 38.55,
-          "lewis_beck_pct": 45.28
+          "lewis_beck_pct": 45.58
         }
       },
       "tariff_sensitivity_2028": [
@@ -315,16 +315,16 @@
           "tariff_rate_pct": 5.0,
           "label": "\u8d38\u6613\u548c\u89e3\uff0c\u5173\u7a0e\u56de\u5230 5%",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 3.76,
+          "projected_cpi_yoy": 3.41,
           "projected_approval_2028": -20.2,
-          "ensemble_R_two_party_pct": 47.01,
+          "ensemble_R_two_party_pct": 47.07,
           "ensemble_rmse": 1.07,
-          "delta_vs_baseline_pp": 0.28,
+          "delta_vs_baseline_pp": 0.27,
           "components": {
             "fair": 55.45,
             "hibbs_invariant": 49.75,
             "abramowitz": 38.55,
-            "lewis_beck": 46.0
+            "lewis_beck": 46.3
           }
         },
         {
@@ -332,16 +332,16 @@
           "tariff_rate_pct": 13.5,
           "label": "\u7ef4\u6301\u5f53\u524d 13.5%\uff08\u57fa\u7ebf\uff09",
           "is_baseline_tariff": true,
-          "projected_cpi_yoy": 4.61,
+          "projected_cpi_yoy": 4.26,
           "projected_approval_2028": -20.2,
-          "ensemble_R_two_party_pct": 46.73,
+          "ensemble_R_two_party_pct": 46.8,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 54.87,
             "hibbs_invariant": 49.75,
             "abramowitz": 38.55,
-            "lewis_beck": 45.28
+            "lewis_beck": 45.58
           }
         },
         {
@@ -349,16 +349,16 @@
           "tariff_rate_pct": 22.0,
           "label": "\u518d\u6b21\u5347\u7ea7\u5230 22%\uff084 \u6708\u5cf0\u503c\u6c34\u5e73\uff09",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 5.46,
+          "projected_cpi_yoy": 5.11,
           "projected_approval_2028": -20.2,
-          "ensemble_R_two_party_pct": 46.45,
+          "ensemble_R_two_party_pct": 46.52,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 54.28,
             "hibbs_invariant": 49.75,
             "abramowitz": 38.55,
-            "lewis_beck": 44.56
+            "lewis_beck": 44.86
           }
         }
       ],
@@ -409,8 +409,8 @@
           "G_real_growth_pct": 0.32,
           "P_admin_inflation_pct": 3.48,
           "Z_good_news_quarters": 3,
-          "cpi_yoy_2026_2028": 5.04,
-          "cpi_yoy_no_tariff_counterfactual": 3.94,
+          "cpi_yoy_2026_2028": 4.69,
+          "cpi_yoy_no_tariff_counterfactual": 3.59,
           "unrate_pct": 4.84,
           "michigan_ics": 44.9,
           "approval_net": -20.1,
@@ -470,22 +470,22 @@
       },
       "lewis_beck_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 44.6,
-        "lower_95ci": 39.6,
-        "upper_95ci": 49.6,
+        "incumbent_two_party_pct": 44.9,
+        "lower_95ci": 39.9,
+        "upper_95ci": 49.9,
         "rmse": 2.5,
-        "win_prob": 0.015,
+        "win_prob": 0.021,
         "inputs": {
           "unrate_pct": 4.84,
-          "cpi_yoy_pct": 5.04,
-          "misery_index": 9.88
+          "cpi_yoy_pct": 4.69,
+          "misery_index": 9.53
         },
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 45.62,
-        "lower_95ci": 43.48,
-        "upper_95ci": 47.77,
+        "incumbent_two_party_pct": 45.69,
+        "lower_95ci": 43.54,
+        "upper_95ci": 47.83,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.0,
@@ -499,7 +499,7 @@
           "fair_pct": 53.24,
           "hibbs_pct": 47.65,
           "abramowitz_pct": 38.53,
-          "lewis_beck_pct": 44.6
+          "lewis_beck_pct": 44.9
         }
       },
       "tariff_sensitivity_2028": [
@@ -508,16 +508,16 @@
           "tariff_rate_pct": 5.0,
           "label": "\u8d38\u6613\u548c\u89e3\uff0c\u5173\u7a0e\u56de\u5230 5%",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 4.19,
+          "projected_cpi_yoy": 3.84,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.9,
+          "ensemble_R_two_party_pct": 45.97,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 53.83,
             "hibbs_invariant": 47.65,
             "abramowitz": 38.53,
-            "lewis_beck": 45.32
+            "lewis_beck": 45.62
           }
         },
         {
@@ -525,16 +525,16 @@
           "tariff_rate_pct": 13.5,
           "label": "\u7ef4\u6301\u5f53\u524d 13.5%\uff08\u57fa\u7ebf\uff09",
           "is_baseline_tariff": true,
-          "projected_cpi_yoy": 5.04,
+          "projected_cpi_yoy": 4.69,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.62,
+          "ensemble_R_two_party_pct": 45.69,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 53.24,
             "hibbs_invariant": 47.65,
             "abramowitz": 38.53,
-            "lewis_beck": 44.6
+            "lewis_beck": 44.9
           }
         },
         {
@@ -542,16 +542,16 @@
           "tariff_rate_pct": 22.0,
           "label": "\u518d\u6b21\u5347\u7ea7\u5230 22%\uff084 \u6708\u5cf0\u503c\u6c34\u5e73\uff09",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 5.89,
+          "projected_cpi_yoy": 5.54,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.34,
+          "ensemble_R_two_party_pct": 45.41,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 52.65,
             "hibbs_invariant": 47.65,
             "abramowitz": 38.53,
-            "lewis_beck": 43.88
+            "lewis_beck": 44.18
           }
         }
       ],
@@ -602,8 +602,8 @@
           "G_real_growth_pct": 1.44,
           "P_admin_inflation_pct": 3.16,
           "Z_good_news_quarters": 4,
-          "cpi_yoy_2026_2028": 4.4,
-          "cpi_yoy_no_tariff_counterfactual": 3.3,
+          "cpi_yoy_2026_2028": 4.05,
+          "cpi_yoy_no_tariff_counterfactual": 2.95,
           "unrate_pct": 4.28,
           "michigan_ics": 47.0,
           "approval_net": -17.8,
@@ -663,22 +663,22 @@
       },
       "lewis_beck_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 45.62,
-        "lower_95ci": 40.62,
-        "upper_95ci": 50.62,
+        "incumbent_two_party_pct": 45.92,
+        "lower_95ci": 40.92,
+        "upper_95ci": 50.92,
         "rmse": 2.5,
-        "win_prob": 0.04,
+        "win_prob": 0.051,
         "inputs": {
           "unrate_pct": 4.28,
-          "cpi_yoy_pct": 4.4,
-          "misery_index": 8.68
+          "cpi_yoy_pct": 4.05,
+          "misery_index": 8.33
         },
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 46.68,
-        "lower_95ci": 44.53,
-        "upper_95ci": 48.82,
+        "incumbent_two_party_pct": 46.74,
+        "lower_95ci": 44.6,
+        "upper_95ci": 48.88,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.001,
@@ -692,7 +692,7 @@
           "fair_pct": 55.19,
           "hibbs_pct": 50.78,
           "abramowitz_pct": 36.79,
-          "lewis_beck_pct": 45.62
+          "lewis_beck_pct": 45.92
         }
       },
       "tariff_sensitivity_2028": [
@@ -701,16 +701,16 @@
           "tariff_rate_pct": 5.0,
           "label": "\u8d38\u6613\u548c\u89e3\uff0c\u5173\u7a0e\u56de\u5230 5%",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 3.55,
+          "projected_cpi_yoy": 3.2,
           "projected_approval_2028": -23.0,
-          "ensemble_R_two_party_pct": 46.96,
+          "ensemble_R_two_party_pct": 47.02,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 55.78,
             "hibbs_invariant": 50.78,
             "abramowitz": 36.79,
-            "lewis_beck": 46.34
+            "lewis_beck": 46.64
           }
         },
         {
@@ -718,16 +718,16 @@
           "tariff_rate_pct": 13.5,
           "label": "\u7ef4\u6301\u5f53\u524d 13.5%\uff08\u57fa\u7ebf\uff09",
           "is_baseline_tariff": true,
-          "projected_cpi_yoy": 4.4,
+          "projected_cpi_yoy": 4.05,
           "projected_approval_2028": -23.0,
-          "ensemble_R_two_party_pct": 46.68,
+          "ensemble_R_two_party_pct": 46.74,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 55.19,
             "hibbs_invariant": 50.78,
             "abramowitz": 36.79,
-            "lewis_beck": 45.62
+            "lewis_beck": 45.92
           }
         },
         {
@@ -735,16 +735,16 @@
           "tariff_rate_pct": 22.0,
           "label": "\u518d\u6b21\u5347\u7ea7\u5230 22%\uff084 \u6708\u5cf0\u503c\u6c34\u5e73\uff09",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 5.25,
+          "projected_cpi_yoy": 4.9,
           "projected_approval_2028": -23.0,
-          "ensemble_R_two_party_pct": 46.39,
+          "ensemble_R_two_party_pct": 46.46,
           "ensemble_rmse": 1.07,
-          "delta_vs_baseline_pp": -0.29,
+          "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 54.6,
             "hibbs_invariant": 50.78,
             "abramowitz": 36.79,
-            "lewis_beck": 44.9
+            "lewis_beck": 45.2
           }
         }
       ],
@@ -758,7 +758,7 @@
           "approval_2026": -14.9,
           "approval_2028": -21.0,
           "abramowitz_2028_R_pct": 38.06,
-          "ensemble_2028_R_pct": 47.03,
+          "ensemble_2028_R_pct": 47.1,
           "ensemble_rmse": 1.07
         },
         {
@@ -770,7 +770,7 @@
           "approval_2026": -17.9,
           "approval_2028": -23.1,
           "abramowitz_2028_R_pct": 36.69,
-          "ensemble_2028_R_pct": 46.65,
+          "ensemble_2028_R_pct": 46.71,
           "ensemble_rmse": 1.07
         },
         {
@@ -782,7 +782,7 @@
           "approval_2026": -16.9,
           "approval_2028": -27.9,
           "abramowitz_2028_R_pct": 33.62,
-          "ensemble_2028_R_pct": 45.78,
+          "ensemble_2028_R_pct": 45.85,
           "ensemble_rmse": 1.07
         }
       ],
@@ -832,8 +832,8 @@
           "G_real_growth_pct": -1.36,
           "P_admin_inflation_pct": 3.96,
           "Z_good_news_quarters": 1,
-          "cpi_yoy_2026_2028": 5.99,
-          "cpi_yoy_no_tariff_counterfactual": 4.89,
+          "cpi_yoy_2026_2028": 5.65,
+          "cpi_yoy_no_tariff_counterfactual": 4.55,
           "unrate_pct": 5.68,
           "michigan_ics": 41.9,
           "approval_net": -19.7,
@@ -893,22 +893,22 @@
       },
       "lewis_beck_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 43.08,
-        "lower_95ci": 38.08,
-        "upper_95ci": 48.08,
+        "incumbent_two_party_pct": 43.37,
+        "lower_95ci": 38.37,
+        "upper_95ci": 48.37,
         "rmse": 2.5,
-        "win_prob": 0.003,
+        "win_prob": 0.004,
         "inputs": {
           "unrate_pct": 5.68,
-          "cpi_yoy_pct": 5.99,
-          "misery_index": 11.67
+          "cpi_yoy_pct": 5.65,
+          "misery_index": 11.33
         },
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 43.23,
-        "lower_95ci": 41.09,
-        "upper_95ci": 45.37,
+        "incumbent_two_party_pct": 43.29,
+        "lower_95ci": 41.15,
+        "upper_95ci": 45.44,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.0,
@@ -922,7 +922,7 @@
           "fair_pct": 49.82,
           "hibbs_pct": 42.97,
           "abramowitz_pct": 38.61,
-          "lewis_beck_pct": 43.08
+          "lewis_beck_pct": 43.37
         }
       },
       "tariff_sensitivity_2028": [
@@ -931,16 +931,16 @@
           "tariff_rate_pct": 5.0,
           "label": "\u8d38\u6613\u548c\u89e3\uff0c\u5173\u7a0e\u56de\u5230 5%",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 5.14,
+          "projected_cpi_yoy": 4.8,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 43.51,
+          "ensemble_R_two_party_pct": 43.57,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 50.41,
             "hibbs_invariant": 42.97,
             "abramowitz": 38.61,
-            "lewis_beck": 43.8
+            "lewis_beck": 44.09
           }
         },
         {
@@ -948,16 +948,16 @@
           "tariff_rate_pct": 13.5,
           "label": "\u7ef4\u6301\u5f53\u524d 13.5%\uff08\u57fa\u7ebf\uff09",
           "is_baseline_tariff": true,
-          "projected_cpi_yoy": 5.99,
+          "projected_cpi_yoy": 5.65,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 43.23,
+          "ensemble_R_two_party_pct": 43.29,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 49.82,
             "hibbs_invariant": 42.97,
             "abramowitz": 38.61,
-            "lewis_beck": 43.08
+            "lewis_beck": 43.37
           }
         },
         {
@@ -965,16 +965,16 @@
           "tariff_rate_pct": 22.0,
           "label": "\u518d\u6b21\u5347\u7ea7\u5230 22%\uff084 \u6708\u5cf0\u503c\u6c34\u5e73\uff09",
           "is_baseline_tariff": false,
-          "projected_cpi_yoy": 6.84,
+          "projected_cpi_yoy": 6.5,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 42.95,
+          "ensemble_R_two_party_pct": 43.01,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 49.23,
             "hibbs_invariant": 42.97,
             "abramowitz": 38.61,
-            "lewis_beck": 42.36
+            "lewis_beck": 42.65
           }
         }
       ],
@@ -1008,9 +1008,9 @@
     "2028_R_two_party_fair": 54.73,
     "2028_R_two_party_hibbs": 49.61,
     "2028_R_two_party_abramowitz": 38.29,
-    "2028_R_two_party_lewis_beck": 45.24,
-    "2028_R_two_party_ensemble": 46.58,
-    "2028_incumbent_two_party_pct": 46.58,
+    "2028_R_two_party_lewis_beck": 45.54,
+    "2028_R_two_party_ensemble": 46.65,
+    "2028_incumbent_two_party_pct": 46.65,
     "2028_incumbent_party": "R",
     "2026_in_party_seat_change": -57.3
   },

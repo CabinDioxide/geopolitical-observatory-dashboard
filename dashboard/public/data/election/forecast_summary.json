@@ -1,14 +1,14 @@
 {
-  "computed_at": "2026-12-09T19:40:14.667692Z",
+  "computed_at": "2026-12-10T21:38:15.477042Z",
   "transmission_max_pressure": 100,
   "scenarios_2028_range": {
-    "min_R_pct_ensemble": 43.23,
-    "max_R_pct_ensemble": 47.74,
+    "min_R_pct_ensemble": 43.29,
+    "max_R_pct_ensemble": 47.81,
     "weighted_R_pct_fair": 54.73,
     "weighted_R_pct_hibbs": 49.61,
     "weighted_R_pct_abramowitz": 38.29,
-    "weighted_R_pct_ensemble": 46.58,
-    "weighted_R_pct": 46.58
+    "weighted_R_pct_ensemble": 46.65,
+    "weighted_R_pct": 46.65
   },
   "scenarios_2026_house_range": {
     "min_R_seat_change": -58.0,
