@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T22:40:43.824379Z",
+  "fetched_at": "2026-12-12T21:17:42.327748Z",
   "series": {
     "DCOILBRENTEU": {
       "name": "Brent crude (USD/bbl)",
@@ -16101,10 +16101,6 @@
         "value": 641.91
       },
       "observations": [
-        {
-          "date": "2020-12-12",
-          "value": 141.22
-        },
         {
           "date": "2020-12-13",
           "value": 379.17

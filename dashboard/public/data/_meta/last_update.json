@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-11T22:40:48.099420Z",
-  "duration_seconds": 264.7,
+  "last_run": "2026-12-12T21:17:46.260099Z",
+  "duration_seconds": 321.6,
   "sources": {
     "gdelt": {
       "status": "ok",
-      "features": 696
+      "features": 476
     },
     "acled": {
       "status": "skipped",
       "reason": "no credentials or no data"
     },
     "ucdp": {
-      "status": "ok",
-      "features": 1298
+      "status": "error",
+      "error": "Could not download any UCDP Candidate CSV"
     },
     "bellingcat": {
       "status": "ok",
@@ -26,7 +26,7 @@
     },
     "ais": {
       "status": "ok",
-      "features": 227,
+      "features": 235,
       "sanctioned_in_chokepoints": 0
     },
     "fred": {
