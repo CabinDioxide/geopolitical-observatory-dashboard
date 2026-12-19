@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-18T11:48:36.953661Z",
+  "computed_at": "2026-12-19T11:16:23.639445Z",
   "scenarios": [
     {
       "scenario": "A_easing",
@@ -26,7 +26,7 @@
           "cpi_yoy_2026_2028": 3.88,
           "cpi_yoy_no_tariff_counterfactual": 2.78,
           "unrate_pct": 4.13,
-          "michigan_ics": 47.5,
+          "michigan_ics": 51.0,
           "approval_net": -20.3,
           "approval_net_2026": -20.3,
           "approval_net_2028": -20.3
@@ -219,7 +219,7 @@
           "cpi_yoy_2026_2028": 4.26,
           "cpi_yoy_no_tariff_counterfactual": 3.16,
           "unrate_pct": 4.47,
-          "michigan_ics": 46.3,
+          "michigan_ics": 49.8,
           "approval_net": -20.2,
           "approval_net_2026": -20.2,
           "approval_net_2028": -20.2
@@ -412,7 +412,7 @@
           "cpi_yoy_2026_2028": 4.69,
           "cpi_yoy_no_tariff_counterfactual": 3.59,
           "unrate_pct": 4.84,
-          "michigan_ics": 44.9,
+          "michigan_ics": 48.4,
           "approval_net": -20.1,
           "approval_net_2026": -20.1,
           "approval_net_2028": -20.1
@@ -605,7 +605,7 @@
           "cpi_yoy_2026_2028": 4.05,
           "cpi_yoy_no_tariff_counterfactual": 2.95,
           "unrate_pct": 4.28,
-          "michigan_ics": 47.0,
+          "michigan_ics": 50.5,
           "approval_net": -17.8,
           "approval_net_2026": -17.8,
           "approval_net_2028": -23.0
@@ -835,7 +835,7 @@
           "cpi_yoy_2026_2028": 5.65,
           "cpi_yoy_no_tariff_counterfactual": 4.55,
           "unrate_pct": 5.68,
-          "michigan_ics": 41.9,
+          "michigan_ics": 45.4,
           "approval_net": -19.7,
           "approval_net_2026": -19.7,
           "approval_net_2028": -19.7

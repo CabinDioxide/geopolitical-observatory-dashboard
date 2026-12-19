@@ -2,10 +2,10 @@
   "_meta": {
     "source": "OFAC SDN",
     "url": "https://www.treasury.gov/ofac/downloads/sdn.xml",
-    "fetched_at": "2026-12-18T11:44:32.208026Z",
-    "total_vessels": 1563,
-    "with_mmsi": 834,
-    "with_imo": 1552,
+    "fetched_at": "2026-12-19T11:12:18.361905Z",
+    "total_vessels": 1555,
+    "with_mmsi": 826,
+    "with_imo": 1544,
     "programs": {
       "CUBA": 2,
       "IRAN": 187,
@@ -30,8 +30,8 @@
       "PEESA-EO14039": 17,
       "RUSSIA-EO14024": 444,
       "GLOMAG": 157,
-      "IRAN-EO13846": 131,
-      "IRAN-EO13902": 347,
+      "IRAN-EO13846": 132,
+      "IRAN-EO13902": 338,
       "UKRAINE-EO13662": 182,
       "ILLICIT-DRUGS-EO14059": 10
     }
@@ -7781,123 +7781,6 @@
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Panama"
     },
-    "636020606": {
-      "uid": "55084",
-      "name": "ADENA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9254862",
-      "mmsi": "636020606",
-      "call_sign": "D5ZY7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "636024578": {
-      "uid": "55086",
-      "name": "LILIANA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9297905",
-      "mmsi": "636024578",
-      "call_sign": "AUHB",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "636020658": {
-      "uid": "55090",
-      "name": "CAMILLA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9254850",
-      "mmsi": "636020658",
-      "call_sign": "5LAB7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "636022667": {
-      "uid": "55092",
-      "name": "DELFINA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9256248",
-      "mmsi": "636022667",
-      "call_sign": "5LJW7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "636023688": {
-      "uid": "55094",
-      "name": "BIANCA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9259927",
-      "mmsi": "636023688",
-      "call_sign": "5LOX8",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
-    "636023554": {
-      "uid": "55096",
-      "name": "ROBERTA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9237008",
-      "mmsi": "636023554",
-      "call_sign": "5LOG7",
-      "vessel_type": "Oil Products Tanker",
-      "flag": "Liberia"
-    },
-    "636023078": {
-      "uid": "55097",
-      "name": "ALEXANDRA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9273260",
-      "mmsi": "636023078",
-      "call_sign": "5LLV6",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "636024318": {
-      "uid": "55098",
-      "name": "BELLAGIO",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9299446",
-      "mmsi": "636024318",
-      "call_sign": "9V6969",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
-    "636024577": {
-      "uid": "55100",
-      "name": "PAOLA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9299458",
-      "mmsi": "636024577",
-      "call_sign": "5LTG7",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
     "629009490": {
       "uid": "55211",
       "name": "KATSUYA",
@@ -11069,6 +10952,19 @@
       "call_sign": "VRLN9",
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Hong Kong"
+    },
+    "314132000": {
+      "uid": "59423",
+      "name": "GAS CONCEPT",
+      "remarks": "(Linked To: QAA ALBAHAR MARINE SERVICES)",
+      "programs": [
+        "IRAN-EO13846"
+      ],
+      "imo": "9386299",
+      "mmsi": "314132000",
+      "call_sign": "8PPT",
+      "vessel_type": "LPG Tanker",
+      "flag": "Barbados"
     }
   },
   "by_imo": {
@@ -28282,123 +28178,6 @@
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Panama"
     },
-    "9254862": {
-      "uid": "55084",
-      "name": "ADENA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9254862",
-      "mmsi": "636020606",
-      "call_sign": "D5ZY7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "9297905": {
-      "uid": "55086",
-      "name": "LILIANA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9297905",
-      "mmsi": "636024578",
-      "call_sign": "AUHB",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "9254850": {
-      "uid": "55090",
-      "name": "CAMILLA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9254850",
-      "mmsi": "636020658",
-      "call_sign": "5LAB7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "9256248": {
-      "uid": "55092",
-      "name": "DELFINA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9256248",
-      "mmsi": "636022667",
-      "call_sign": "5LJW7",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "9259927": {
-      "uid": "55094",
-      "name": "BIANCA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9259927",
-      "mmsi": "636023688",
-      "call_sign": "5LOX8",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
-    "9237008": {
-      "uid": "55096",
-      "name": "ROBERTA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9237008",
-      "mmsi": "636023554",
-      "call_sign": "5LOG7",
-      "vessel_type": "Oil Products Tanker",
-      "flag": "Liberia"
-    },
-    "9273260": {
-      "uid": "55097",
-      "name": "ALEXANDRA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9273260",
-      "mmsi": "636023078",
-      "call_sign": "5LLV6",
-      "vessel_type": "Crude Oil Tanker",
-      "flag": "Liberia"
-    },
-    "9299446": {
-      "uid": "55098",
-      "name": "BELLAGIO",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9299446",
-      "mmsi": "636024318",
-      "call_sign": "9V6969",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
-    "9299458": {
-      "uid": "55100",
-      "name": "PAOLA",
-      "remarks": "(Linked To: BABYLON NAVIGATION DMCC)",
-      "programs": [
-        "IRAN-EO13902"
-      ],
-      "imo": "9299458",
-      "mmsi": "636024577",
-      "call_sign": "5LTG7",
-      "vessel_type": "Chemical/Products Tanker",
-      "flag": "Liberia"
-    },
     "9178068": {
       "uid": "55211",
       "name": "KATSUYA",
@@ -31713,6 +31492,19 @@
       "call_sign": "VRLN9",
       "vessel_type": "Chemical/Oil Tanker",
       "flag": "Hong Kong"
+    },
+    "9386299": {
+      "uid": "59423",
+      "name": "GAS CONCEPT",
+      "remarks": "(Linked To: QAA ALBAHAR MARINE SERVICES)",
+      "programs": [
+        "IRAN-EO13846"
+      ],
+      "imo": "9386299",
+      "mmsi": "314132000",
+      "call_sign": "8PPT",
+      "vessel_type": "LPG Tanker",
+      "flag": "Barbados"
     }
   }
 }

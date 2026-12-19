@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-18T11:48:36.964798Z",
-  "duration_seconds": 261.2,
+  "last_run": "2026-12-19T11:16:23.650821Z",
+  "duration_seconds": 263.8,
   "sources": {
     "gdelt": {
       "status": "ok",
-      "features": 775
+      "features": 678
     },
     "acled": {
       "status": "skipped",
@@ -20,14 +20,13 @@
     },
     "ofac": {
       "status": "ok",
-      "vessels": 1563,
-      "with_mmsi": 834,
-      "with_imo": 1552
+      "vessels": 1555,
+      "with_mmsi": 826,
+      "with_imo": 1544
     },
     "ais": {
-      "status": "ok",
-      "features": 211,
-      "sanctioned_in_chokepoints": 0
+      "status": "skipped",
+      "reason": "no API key or no data"
     },
     "fred": {
       "status": "ok",
