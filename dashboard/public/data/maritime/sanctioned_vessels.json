@@ -2,7 +2,7 @@
   "_meta": {
     "source": "OFAC SDN",
     "url": "https://www.treasury.gov/ofac/downloads/sdn.xml",
-    "fetched_at": "2026-12-20T11:20:20.435232Z",
+    "fetched_at": "2026-12-21T13:45:15.910456Z",
     "total_vessels": 1555,
     "with_mmsi": 826,
     "with_imo": 1544,
