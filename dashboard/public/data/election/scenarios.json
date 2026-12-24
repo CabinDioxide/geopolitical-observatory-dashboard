@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-23T12:55:06.647487Z",
+  "computed_at": "2026-12-24T12:59:28.029927Z",
   "scenarios": [
     {
       "scenario": "A_easing",
@@ -59,13 +59,13 @@
       },
       "hibbs_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 51.62,
-        "lower_95ci": 47.92,
-        "upper_95ci": 55.32,
+        "incumbent_two_party_pct": 51.64,
+        "lower_95ci": 47.94,
+        "upper_95ci": 55.34,
         "rmse": 1.85,
-        "win_prob": 0.809,
+        "win_prob": 0.812,
         "inputs": {
-          "weighted_real_dpi_growth": 1.5809302162549508,
+          "weighted_real_dpi_growth": 1.5875695590255676,
           "cumulative_fatalities": 0
         }
       },
@@ -98,11 +98,11 @@
       },
       "ensemble_2028": {
         "incumbent_two_party_pct": 47.81,
-        "lower_95ci": 45.66,
-        "upper_95ci": 49.95,
+        "lower_95ci": 45.67,
+        "upper_95ci": 49.96,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
-        "win_prob": 0.02,
+        "win_prob": 0.021,
         "weights": {
           "fair": 0.214,
           "hibbs": 0.29,
@@ -111,7 +111,7 @@
         },
         "components": {
           "fair_pct": 56.44,
-          "hibbs_pct": 51.62,
+          "hibbs_pct": 51.64,
           "abramowitz_pct": 38.56,
           "lewis_beck_pct": 46.19
         }
@@ -129,7 +129,7 @@
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 57.02,
-            "hibbs_invariant": 51.62,
+            "hibbs_invariant": 51.64,
             "abramowitz": 38.56,
             "lewis_beck": 46.91
           }
@@ -146,7 +146,7 @@
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 56.44,
-            "hibbs_invariant": 51.62,
+            "hibbs_invariant": 51.64,
             "abramowitz": 38.56,
             "lewis_beck": 46.19
           }
@@ -163,7 +163,7 @@
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 55.85,
-            "hibbs_invariant": 51.62,
+            "hibbs_invariant": 51.64,
             "abramowitz": 38.56,
             "lewis_beck": 45.47
           }
@@ -252,13 +252,13 @@
       },
       "hibbs_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 49.75,
-        "lower_95ci": 46.05,
-        "upper_95ci": 53.45,
+        "incumbent_two_party_pct": 49.77,
+        "lower_95ci": 46.07,
+        "upper_95ci": 53.47,
         "rmse": 1.85,
-        "win_prob": 0.446,
+        "win_prob": 0.451,
         "inputs": {
-          "weighted_real_dpi_growth": 1.0451934592793277,
+          "weighted_real_dpi_growth": 1.0518328020499446,
           "cumulative_fatalities": 0
         }
       },
@@ -291,7 +291,7 @@
       },
       "ensemble_2028": {
         "incumbent_two_party_pct": 46.8,
-        "lower_95ci": 44.65,
+        "lower_95ci": 44.66,
         "upper_95ci": 48.94,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
@@ -304,7 +304,7 @@
         },
         "components": {
           "fair_pct": 54.87,
-          "hibbs_pct": 49.75,
+          "hibbs_pct": 49.77,
           "abramowitz_pct": 38.55,
           "lewis_beck_pct": 45.58
         }
@@ -317,12 +317,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 3.41,
           "projected_approval_2028": -20.2,
-          "ensemble_R_two_party_pct": 47.07,
+          "ensemble_R_two_party_pct": 47.08,
           "ensemble_rmse": 1.07,
-          "delta_vs_baseline_pp": 0.27,
+          "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 55.45,
-            "hibbs_invariant": 49.75,
+            "hibbs_invariant": 49.77,
             "abramowitz": 38.55,
             "lewis_beck": 46.3
           }
@@ -339,7 +339,7 @@
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 54.87,
-            "hibbs_invariant": 49.75,
+            "hibbs_invariant": 49.77,
             "abramowitz": 38.55,
             "lewis_beck": 45.58
           }
@@ -356,7 +356,7 @@
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 54.28,
-            "hibbs_invariant": 49.75,
+            "hibbs_invariant": 49.77,
             "abramowitz": 38.55,
             "lewis_beck": 44.86
           }
@@ -445,13 +445,13 @@
       },
       "hibbs_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 47.65,
-        "lower_95ci": 43.95,
-        "upper_95ci": 51.35,
+        "incumbent_two_party_pct": 47.68,
+        "lower_95ci": 43.98,
+        "upper_95ci": 51.38,
         "rmse": 1.85,
-        "win_prob": 0.102,
+        "win_prob": 0.105,
         "inputs": {
-          "weighted_real_dpi_growth": 0.44548813430661516,
+          "weighted_real_dpi_growth": 0.4521274770772319,
           "cumulative_fatalities": 0
         }
       },
@@ -483,9 +483,9 @@
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 45.69,
-        "lower_95ci": 43.54,
-        "upper_95ci": 47.83,
+        "incumbent_two_party_pct": 45.7,
+        "lower_95ci": 43.55,
+        "upper_95ci": 47.84,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.0,
@@ -497,7 +497,7 @@
         },
         "components": {
           "fair_pct": 53.24,
-          "hibbs_pct": 47.65,
+          "hibbs_pct": 47.68,
           "abramowitz_pct": 38.53,
           "lewis_beck_pct": 44.9
         }
@@ -510,12 +510,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 3.84,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.97,
+          "ensemble_R_two_party_pct": 45.98,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 53.83,
-            "hibbs_invariant": 47.65,
+            "hibbs_invariant": 47.68,
             "abramowitz": 38.53,
             "lewis_beck": 45.62
           }
@@ -527,12 +527,12 @@
           "is_baseline_tariff": true,
           "projected_cpi_yoy": 4.69,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.69,
+          "ensemble_R_two_party_pct": 45.7,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 53.24,
-            "hibbs_invariant": 47.65,
+            "hibbs_invariant": 47.68,
             "abramowitz": 38.53,
             "lewis_beck": 44.9
           }
@@ -544,12 +544,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 5.54,
           "projected_approval_2028": -20.1,
-          "ensemble_R_two_party_pct": 45.41,
+          "ensemble_R_two_party_pct": 45.42,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 52.65,
-            "hibbs_invariant": 47.65,
+            "hibbs_invariant": 47.68,
             "abramowitz": 38.53,
             "lewis_beck": 44.18
           }
@@ -638,13 +638,13 @@
       },
       "hibbs_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 50.78,
-        "lower_95ci": 47.08,
-        "upper_95ci": 54.48,
+        "incumbent_two_party_pct": 50.8,
+        "lower_95ci": 47.1,
+        "upper_95ci": 54.5,
         "rmse": 1.85,
-        "win_prob": 0.663,
+        "win_prob": 0.668,
         "inputs": {
-          "weighted_real_dpi_growth": 1.3410480862658656,
+          "weighted_real_dpi_growth": 1.3476874290364826,
           "cumulative_fatalities": 0
         }
       },
@@ -676,9 +676,9 @@
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 46.74,
+        "incumbent_two_party_pct": 46.75,
         "lower_95ci": 44.6,
-        "upper_95ci": 48.88,
+        "upper_95ci": 48.89,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
         "win_prob": 0.001,
@@ -690,7 +690,7 @@
         },
         "components": {
           "fair_pct": 55.19,
-          "hibbs_pct": 50.78,
+          "hibbs_pct": 50.8,
           "abramowitz_pct": 36.79,
           "lewis_beck_pct": 45.92
         }
@@ -703,12 +703,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 3.2,
           "projected_approval_2028": -23.0,
-          "ensemble_R_two_party_pct": 47.02,
+          "ensemble_R_two_party_pct": 47.03,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 55.78,
-            "hibbs_invariant": 50.78,
+            "hibbs_invariant": 50.8,
             "abramowitz": 36.79,
             "lewis_beck": 46.64
           }
@@ -720,12 +720,12 @@
           "is_baseline_tariff": true,
           "projected_cpi_yoy": 4.05,
           "projected_approval_2028": -23.0,
-          "ensemble_R_two_party_pct": 46.74,
+          "ensemble_R_two_party_pct": 46.75,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 55.19,
-            "hibbs_invariant": 50.78,
+            "hibbs_invariant": 50.8,
             "abramowitz": 36.79,
             "lewis_beck": 45.92
           }
@@ -739,10 +739,10 @@
           "projected_approval_2028": -23.0,
           "ensemble_R_two_party_pct": 46.46,
           "ensemble_rmse": 1.07,
-          "delta_vs_baseline_pp": -0.28,
+          "delta_vs_baseline_pp": -0.29,
           "components": {
             "fair": 54.6,
-            "hibbs_invariant": 50.78,
+            "hibbs_invariant": 50.8,
             "abramowitz": 36.79,
             "lewis_beck": 45.2
           }
@@ -770,7 +770,7 @@
           "approval_2026": -17.9,
           "approval_2028": -23.1,
           "abramowitz_2028_R_pct": 36.69,
-          "ensemble_2028_R_pct": 46.71,
+          "ensemble_2028_R_pct": 46.72,
           "ensemble_rmse": 1.07
         },
         {
@@ -868,13 +868,13 @@
       },
       "hibbs_2028": {
         "incumbent_party": "R",
-        "incumbent_two_party_pct": 42.97,
-        "lower_95ci": 39.27,
-        "upper_95ci": 46.67,
+        "incumbent_two_party_pct": 42.99,
+        "lower_95ci": 39.29,
+        "upper_95ci": 46.69,
         "rmse": 1.85,
         "win_prob": 0.0,
         "inputs": {
-          "weighted_real_dpi_growth": -0.8978517936322611,
+          "weighted_real_dpi_growth": -0.8912124508616444,
           "cumulative_fatalities": 0
         }
       },
@@ -906,8 +906,8 @@
         "calibration_note": "Priors only; coefficients to be re-estimated on 1948-2020 sample."
       },
       "ensemble_2028": {
-        "incumbent_two_party_pct": 43.29,
-        "lower_95ci": 41.15,
+        "incumbent_two_party_pct": 43.3,
+        "lower_95ci": 41.16,
         "upper_95ci": 45.44,
         "ensemble_rmse": 1.07,
         "ensemble_rmse_note": "Lower bound assuming residual independence (see B3 TODO).",
@@ -920,7 +920,7 @@
         },
         "components": {
           "fair_pct": 49.82,
-          "hibbs_pct": 42.97,
+          "hibbs_pct": 42.99,
           "abramowitz_pct": 38.61,
           "lewis_beck_pct": 43.37
         }
@@ -933,12 +933,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 4.8,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 43.57,
+          "ensemble_R_two_party_pct": 43.58,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.28,
           "components": {
             "fair": 50.41,
-            "hibbs_invariant": 42.97,
+            "hibbs_invariant": 42.99,
             "abramowitz": 38.61,
             "lewis_beck": 44.09
           }
@@ -950,12 +950,12 @@
           "is_baseline_tariff": true,
           "projected_cpi_yoy": 5.65,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 43.29,
+          "ensemble_R_two_party_pct": 43.3,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": 0.0,
           "components": {
             "fair": 49.82,
-            "hibbs_invariant": 42.97,
+            "hibbs_invariant": 42.99,
             "abramowitz": 38.61,
             "lewis_beck": 43.37
           }
@@ -967,12 +967,12 @@
           "is_baseline_tariff": false,
           "projected_cpi_yoy": 6.5,
           "projected_approval_2028": -19.7,
-          "ensemble_R_two_party_pct": 43.01,
+          "ensemble_R_two_party_pct": 43.02,
           "ensemble_rmse": 1.07,
           "delta_vs_baseline_pp": -0.28,
           "components": {
             "fair": 49.23,
-            "hibbs_invariant": 42.97,
+            "hibbs_invariant": 42.99,
             "abramowitz": 38.61,
             "lewis_beck": 42.65
           }
@@ -1006,7 +1006,7 @@
   ],
   "weighted_summary": {
     "2028_R_two_party_fair": 54.73,
-    "2028_R_two_party_hibbs": 49.61,
+    "2028_R_two_party_hibbs": 49.63,
     "2028_R_two_party_abramowitz": 38.29,
     "2028_R_two_party_lewis_beck": 45.54,
     "2028_R_two_party_ensemble": 46.65,

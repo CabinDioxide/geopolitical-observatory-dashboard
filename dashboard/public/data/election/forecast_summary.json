@@ -1,11 +1,11 @@
 {
-  "computed_at": "2026-12-23T12:55:06.663805Z",
+  "computed_at": "2026-12-24T12:59:28.041132Z",
   "transmission_max_pressure": 100,
   "scenarios_2028_range": {
-    "min_R_pct_ensemble": 43.29,
+    "min_R_pct_ensemble": 43.3,
     "max_R_pct_ensemble": 47.81,
     "weighted_R_pct_fair": 54.73,
-    "weighted_R_pct_hibbs": 49.61,
+    "weighted_R_pct_hibbs": 49.63,
     "weighted_R_pct_abramowitz": 38.29,
     "weighted_R_pct_ensemble": 46.65,
     "weighted_R_pct": 46.65
@@ -20,7 +20,7 @@
     "R_majority_prob": 0.11099999999999999
   },
   "model_disagreement": {
-    "fair_minus_hibbs": 5.12,
+    "fair_minus_hibbs": 5.1,
     "fair_minus_abramowitz": 16.44,
     "interpretation": "Large gaps signal that perception/data divergence is driving model uncertainty (1992 Bush 41 mode)."
   }
