@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T14:14:15.376800Z",
+  "as_of": "2026-12-30T13:24:32.292497Z",
   "chain": [
     {
       "step": 1,
@@ -28,7 +28,7 @@
       "name": "\u7f8e\u56fd\u96f6\u552e\u6c7d\u6cb9",
       "name_en": "US retail gasoline",
       "tag": "\u4e2d\u6e38",
-      "current": 3.324,
+      "current": 3.318,
       "unit": "USD/\u52a0\u4ed1",
       "unit_en": "USD/gal",
       "baseline": 3.4,
@@ -414,7 +414,7 @@
   "raw_inputs_for_model": {
     "brent": 93.05,
     "wti": 86.64,
-    "gas_retail": 3.324,
+    "gas_retail": 3.318,
     "cpi_yoy": 3.7325072370586745,
     "core_cpi_yoy": 2.9268101122814927,
     "rdpi_yoy": 1.4467940999397952,
