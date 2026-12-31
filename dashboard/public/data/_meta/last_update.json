@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-30T13:24:32.358957Z",
-  "duration_seconds": 264.8,
+  "last_run": "2026-12-31T13:42:19.079089Z",
+  "duration_seconds": 261.3,
   "sources": {
     "gdelt": {
       "status": "ok",
-      "features": 1360
+      "features": 1074
     },
     "acled": {
       "status": "skipped",
